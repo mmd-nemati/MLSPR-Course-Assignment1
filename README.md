@@ -2,6 +2,8 @@
 
 CIFAR-10, clean ResNet-18, shared RGB spatial masks, and an L-infinity bound of 2/255. This repository contains the graded-assignment notebook and the course's original source modules. The notebook covers **Part A**, **Part B V1**, and **Part B V2**; it retains the actual full-run results and representative mask plots.
 
+The original source code was taken from the[ course's official repository](https://github.com/SU-Intelligent-systems-Lab/EE48012-58012-Security-Privacy-Robustness-ML/tree/main/lab-2).
+
 ## Files
 
 - `mlspr-assignment1.ipynb`: complete graded-assignment workflow, with saved outputs.
@@ -34,7 +36,7 @@ A newly trained model is not guaranteed to reproduce the saved ASRs. The preserv
 
 ## Run on Kaggle
 
-1. Upload this `lab-2` directory as a dataset (including the source modules and helpers), attach the original clean checkpoint/data if available, and import `mlspr-assignment1.ipynb`.
+1. Upload this code in `lab-2` directory as a dataset (including the source modules and helpers), attach the original clean checkpoint/data if available, and import `mlspr-assignment1.ipynb`.
 2. Enable a GPU. In the setup cell set `KAGGLE_SOURCE` to the mounted source directory containing `main.py` (or set the `MLSPR_SOURCE_DIR` environment variable). If the original weights are in a different dataset, set `MLSPR_CHECKPOINT` to that file's path. The setup copies the required source modules and existing data/checkpoints into `/kaggle/working/lab-2`.
 3. Restart the kernel and run the notebook in order through section 5. Section 6 is optional and produces report-styled figures. Do not rerun the training cell with a different checkpoint if the goal is to reproduce the original results.
 

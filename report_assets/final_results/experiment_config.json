@@ -1,0 +1,20 @@
+{
+    "selected_version": "V2",
+    "clean_correct_images": 9482,
+    "development_subset_size": 384,
+    "runtime_minutes": 29.68706450665001,
+    "eps": 0.00784313725490196,
+    "alpha": 0.000980392156862745,
+    "pgd_steps": 20,
+    "mask_steps": 20,
+    "mask_lr": 0.02,
+    "mask_init_scale": 0.1,
+    "warmup_steps": 0,
+    "keep_best": false,
+    "dense_latent": true,
+    "mask_loss": "margin",
+    "final_pgd_loss": "cross_entropy",
+    "cohort_seed": 0,
+    "attack_seed": 123,
+    "device": "cuda"
+}

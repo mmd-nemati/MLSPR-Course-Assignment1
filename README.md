@@ -1,4 +1,4 @@
-# Graded Assignment 1 — Sparse adversarial attacks
+# Graded Assignment 1 - Sparse adversarial attacks
 
 CIFAR-10, clean ResNet-18, shared RGB spatial masks, and an L-infinity bound of 2/255. This repository contains the graded-assignment notebook and the course's original source modules. The notebook covers **Part A**, **Part B V1**, and **Part B V2**; it retains the actual full-run results and representative mask plots.
 
